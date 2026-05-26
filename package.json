@@ -1,0 +1,7 @@
+{
+  "name": "github-banner",
+  "version": "1.0.0",
+  "description": "Animated Mahoraga GitHub profile banner with live stats",
+  "private": true,
+  "type": "module"
+}
